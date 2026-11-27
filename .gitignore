@@ -1,0 +1,11 @@
+# secrets and local state
+.env
+api_spend.json
+.claude/
+
+# scratch space (post drafts, experiments)
+tmp/
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

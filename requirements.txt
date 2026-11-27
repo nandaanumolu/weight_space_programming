@@ -1,0 +1,6 @@
+numpy
+matplotlib
+pillow
+anthropic>=0.95
+python-dotenv
+ipykernel
